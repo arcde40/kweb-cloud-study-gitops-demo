@@ -1,4 +1,4 @@
-# kweb-www 를 kweb-<내 아이디>로 바꾸고 push
+# kweb-demo 를 kweb-<내 아이디>로 바꾸고 push
 apiVersion: networking.k8s.io/v1
 kind: Ingress
 metadata:
@@ -6,7 +6,7 @@ metadata:
 spec:
   ingressClassName: traefik
   rules:
-    - host: kweb-www.fjey.me
+    - host: kweb-demo.fjey.me
       http:
         paths:
           - path: /
